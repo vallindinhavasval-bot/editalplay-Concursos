@@ -1,0 +1,25 @@
+{
+  "name": "EditalPlay Concursos • Blindado Concursos",
+  "short_name": "EditalPlay",
+  "description": "Plataforma gamificada com as disciplinas mais cobradas em concursos públicos — Blindado Concursos.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070913",
+  "theme_color": "#070913",
+  "icons": [
+    {
+      "src": "/images/blindado-logo-full.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/blindado-logo-full.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
